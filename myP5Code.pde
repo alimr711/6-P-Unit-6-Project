@@ -12,6 +12,20 @@ void draw(){
 
   //💡⬇️⬇️⬇️💡 Your Code For This Project Goes Here
   
+ //The border
+ fill(200, 50, 40, 30);
+ rect(40, 40, 320, 320);
+
+ //Inner box
+ fill(300, 360, 350, 130);
+ rect(75, 65, 250, 270);
+
+ //Stem
+ fill(0, 300, 150, 100);
+ rect(160, 90, 10, 40); 
+ 
+
+
 
   
 
